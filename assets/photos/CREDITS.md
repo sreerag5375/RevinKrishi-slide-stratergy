@@ -20,7 +20,6 @@ All photos are free to use under the Unsplash licence (https://unsplash.com/lice
 - stage-seedling.jpg: Annemarie Schaepman, https://unsplash.com/photos/a-close-up-of-a-bunch-of-plants-in-pots-5lmi2lh2oGU
 - stage-growth.jpg: Jael Coon, https://unsplash.com/photos/a-close-up-of-some-leaves-teqE1PtSmCk
 - stage-flower.jpg: Luella Wong, https://unsplash.com/photos/delicate-white-flower-on-a-green-plant-JgMSo5PwmyM
-- walk.jpg: vivek vk, https://unsplash.com/photos/man-in-white-shirt-and-black-shorts-standing-on-green-grass-field-during-daytime-7YV-1obuFlg
 - paddies.jpg: Nuno Alves, https://unsplash.com/photos/aerial-view-of-lush-green-rice-terraces-C_MBYLprE8s
 - australia.jpg: Arie Oldman, https://unsplash.com/photos/rows-of-plants-in-a-field-EQRTs_I9Jq8 (vineyard in Denman, New South Wales)
 - drone.jpg: DRONE EFT, https://unsplash.com/photos/drone-spraying-green-crop-field-nMDwrS1NsIE
