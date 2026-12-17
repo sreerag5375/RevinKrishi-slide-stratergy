@@ -41,10 +41,9 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 .field img { width: 100%; height: 100%; object-position: 34% 52%; }
 .mark, .title { z-index: 1; }
 .mark { position: absolute; left: var(--side); top: 5.5vh; width: calc(var(--u) * 8); min-width: 84px; aspect-ratio: 686 / 314; }
-.title { position: absolute; left: var(--side); right: var(--side); bottom: calc(46% + 7vh); display: grid; grid-template-columns: 1.45fr 1fr; gap: calc(var(--u) * 2) 4vw; align-items: center; }
+.title { position: absolute; left: var(--side); right: var(--side); bottom: calc(46% + 10vh); display: grid; gap: calc(var(--u) * 2); }
 .intro h1 { grid-column: 1 / -1; margin-left: -.035em; font-size: min(9.35vw, 20vh); font-weight: 800; font-stretch: 125%; line-height: .95; letter-spacing: -.035em; white-space: nowrap; }
 .subtitle { font-size: calc(var(--u) * 2.5); font-weight: 650; font-stretch: 112%; line-height: 1.2; color: var(--green); text-wrap: balance; }
-.tagline { font-size: max(15px, calc(var(--u) * 1.6)); line-height: 1.5; color: var(--soft); text-wrap: pretty; }
 .is-active .field img { animation: settle 1.6s cubic-bezier(.2, .75, .2, 1); }
 @keyframes settle { from { transform: scale(1.08); } }
 
@@ -187,7 +186,6 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 .network .flow .half.dark { padding: 0 var(--side) 0 3vw; }
 .network .flow .half li::after { display: none; }
 .network .half.dark li > svg { width: calc(var(--u) * 5.6); height: calc(var(--u) * 5.6); padding: calc(var(--u) * 1); }
-.network .half.dark .depends { margin-top: calc(var(--u) * 1.6); padding: calc(var(--u) * 1.3) 0 0; border-top: 1px solid rgb(255 255 255 / .25); font-size: max(13px, calc(var(--u) * 1.3)); }
 .chain { position: relative; display: grid; grid-template-columns: 21fr 14.5fr 17fr; gap: calc(var(--u) * 2.6); align-items: center; }
 .kerala { grid-area: 1 / 1; height: calc(var(--u) * 35); overflow: visible; }
 .kerala .halo { fill: rgb(166 206 69 / .4); stroke: var(--leaf); stroke-width: 1.5; }
@@ -337,8 +335,7 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
   .title { top: 100px; bottom: auto; display: block; }
   .intro h1 { font-size: 10.1vw; }
   .subtitle { margin: 14px 0 10px; font-size: 20px; }
-  .tagline { font-size: 16px; }
-  .intro .field { top: 300px; }
+  .intro .field { top: 240px; }
 
   .topic { display: block; }
   .topic header { display: block; padding: 28px 24px 26px; }
@@ -404,7 +401,6 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
   .network .flow .half { padding: 26px 24px; }
   .network .flow .half.dark { padding: 26px 24px 92px; }
   .network .half.dark li > svg { width: 60px; height: 60px; padding: 12px; }
-  .network .half.dark .depends { margin-top: 16px; padding-top: 14px; font-size: 14px; }
   .chain { display: flex; flex-direction: column; align-items: stretch; gap: 26px; }
   .kerala { order: 1; height: 400px; margin-top: -14px; }
   .step { order: 2; }
