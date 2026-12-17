@@ -23,5 +23,10 @@ All photos are free to use under the Unsplash licence (https://unsplash.com/lice
 - walk.jpg: vivek vk, https://unsplash.com/photos/man-in-white-shirt-and-black-shorts-standing-on-green-grass-field-during-daytime-7YV-1obuFlg
 - paddies.jpg: Nuno Alves, https://unsplash.com/photos/aerial-view-of-lush-green-rice-terraces-C_MBYLprE8s
 - australia.jpg: Arie Oldman, https://unsplash.com/photos/rows-of-plants-in-a-field-EQRTs_I9Jq8 (vineyard in Denman, New South Wales)
+- drone.jpg: DRONE EFT, https://unsplash.com/photos/drone-spraying-green-crop-field-nMDwrS1NsIE
+- market.jpg: Frédéric Barriol, https://unsplash.com/photos/woman-in-pink-and-white-stripe-long-sleeve-shirt-sitting-on-brown-wooden-chair-surrounded-by-czt2KF17CtE
+- workbench.jpg: Minh Đức, https://unsplash.com/photos/a-close-up-of-a-person-working-on-a-circuit-board-ckXDuDyn4d8
 
 Map: Kerala boundary from DataMeet India community via geoBoundaries (https://www.geoboundaries.org), CC BY 2.5 IN, simplified.
+
+News image: government-news.jpg is a cropped social media post by Ente Samrambham (11 December), supplied by the user. It is not covered by the Unsplash licence.
