@@ -83,7 +83,6 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 @keyframes branch-right { from { opacity: 0; transform: translateX(calc(-50% - var(--u) * 12)) scale(.4); } }
 
 /* ---------- 3: Crop Discovery. Customers flow through the app into revenue. ---------- */
-.topic:is(.discovery, .inputs) { grid-template-rows: 26fr 55fr 19fr; }
 .topic:is(.discovery, .inputs) header { grid-template-columns: 64fr 36fr; }
 .discovery h2 { font-size: calc(var(--u) * 5); white-space: nowrap; }
 :is(.discovery, .inputs) .lead { padding-left: 0; font-size: max(14px, calc(var(--u) * 1.55)); }
@@ -104,24 +103,18 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 .flow .half:not(.dark) li::after { left: calc(100% + .4em); width: calc(14vw - var(--u) * 10.4 - .4em); }
 .flow .half.dark li::after { right: calc(100% + .6em); width: calc(14vw - var(--u) * 10.4 - .6em); border-color: var(--leaf); }
 
-.phone { position: absolute; z-index: 1; left: 50%; bottom: 0; width: calc(var(--u) * 20); height: min(100% - var(--u) * 2, var(--u) * 37); transform: translateX(-50%); padding: calc(var(--u) * 2.4) calc(var(--u) * 1.25) 0; border: calc(var(--u) * .6) solid #0a1811; border-bottom: 0; border-radius: calc(var(--u) * 3) calc(var(--u) * 3) 0 0; background: #fff; font-size: max(10px, calc(var(--u) * 1.02)); overflow: hidden; }
+.phone { position: absolute; z-index: 1; left: 50%; bottom: 0; width: calc(var(--u) * 20); height: min(100% - var(--u) * 3, var(--u) * 35); transform: translateX(-50%); padding: calc(var(--u) * 2.4) calc(var(--u) * 1.25) 0; border: calc(var(--u) * .6) solid #0a1811; border-bottom: 0; border-radius: calc(var(--u) * 3) calc(var(--u) * 3) 0 0; background: #fff; font-size: max(10px, calc(var(--u) * 1.02)); overflow: hidden; }
 .phone::before { content: ""; position: absolute; left: 50%; top: calc(var(--u) * .8); width: 26%; height: calc(var(--u) * .55); margin-left: -13%; border-radius: 1em; background: #0a1811; }
 .screen-title { white-space: nowrap; font-size: 1.5em; font-weight: 750; font-stretch: 108%; }
 .chips { display: flex; gap: .4em; margin: .7em 0 .9em; }
 .chips span { padding: .3em .65em; border-radius: 1em; background: #edf3e6; color: var(--green); font-size: .88em; font-weight: 600; }
-.phone li { display: flex; align-items: center; gap: .6em; padding: .6em 0; border-top: 1px solid #12261d1f; }
+.phone li { display: flex; align-items: center; gap: .6em; padding: 1.05em 0; border-top: 1px solid #12261d1f; }
 .phone img { width: calc(var(--u) * 3.9); height: calc(var(--u) * 3.9); border-radius: .6em; }
 .phone li b { flex: 1; font-weight: 650; }
 .phone li span { padding: .45em .6em; border-radius: .5em; background: var(--green); color: #fff; font-size: .88em; font-weight: 650; white-space: nowrap; }
 
-.plan { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 2.6); align-content: start; padding: calc(var(--u) * 1.9) var(--side) 0; font-size: max(13px, calc(var(--u) * 1.3)); line-height: 1.35; color: var(--soft); }
-.plan b { display: block; margin-bottom: .2em; font-size: 1.2em; font-stretch: 108%; color: var(--ink); }
-.plan li { text-wrap: balance; }
-.plan .result { color: var(--green); font-weight: 600; }
-.plan .result b { color: var(--green); }
 
 /* ---------- 4: Input Sales. One crop's season, with a sale at each stage. ---------- */
-.topic.inputs { grid-template-rows: 29fr 71fr; }
 .inputs h2 { font-size: calc(var(--u) * 3.6); }
 .side-title small { margin-left: .5em; font-size: .62em; font-weight: 500; font-stretch: 100%; letter-spacing: 0; color: var(--soft); white-space: nowrap; }
 .inputs .halves { grid-template-columns: 64fr 36fr; }
@@ -221,6 +214,34 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 .route ul { display: flex; flex-wrap: wrap; gap: calc(var(--u) * .5); margin-top: calc(var(--u) * 1.2); }
 .route li { padding: .4em .8em; border-radius: 2em; background: var(--leaf); color: var(--forest); font-size: max(11px, calc(var(--u) * 1.1)); font-weight: 650; white-space: nowrap; }
 
+/* ---------- 8: Weather Data Network. Field data from Kerala becomes something to sell. ---------- */
+.network h2 { font-size: calc(var(--u) * 3.5); white-space: nowrap; }
+.topic.network header, .network .halves { grid-template-columns: 64fr 36fr; }
+.network .flow .half { padding: 0 3vw 0 var(--side); }
+.network .flow .half.dark { padding: 0 var(--side) 0 3vw; }
+.network .flow .half li::after { display: none; }
+.network .half.dark li > svg { width: calc(var(--u) * 5.6); height: calc(var(--u) * 5.6); padding: calc(var(--u) * 1); }
+.network .half.dark .depends { margin-top: calc(var(--u) * 1.6); padding: calc(var(--u) * 1.3) 0 0; border-top: 1px solid rgb(255 255 255 / .25); font-size: max(13px, calc(var(--u) * 1.3)); }
+.chain { position: relative; display: grid; grid-template-columns: 21fr 14.5fr 17fr; gap: calc(var(--u) * 2.6); align-items: center; }
+.kerala { grid-area: 1 / 1; height: calc(var(--u) * 35); overflow: visible; }
+.kerala .halo { fill: rgb(166 206 69 / .4); stroke: var(--leaf); stroke-width: 1.5; }
+.kerala .links { fill: none; stroke: #fff; stroke-width: 2.5; stroke-dasharray: 1 6; stroke-linecap: round; }
+.kerala .dots { fill: var(--leaf); stroke: #fff; stroke-width: 3.5; }
+.step h3 { margin: 0; }
+.flow .half .step h3 { font-size: calc(var(--u) * 1.9); }
+.step > p { margin-top: .2em; font-size: max(12px, calc(var(--u) * 1.25)); line-height: 1.35; color: var(--soft); }
+.step small { display: block; font-size: .88em; }
+.step.collect { grid-area: 1 / 1; align-self: end; width: calc(var(--u) * 10.5); margin-bottom: calc(var(--u) * 1); }
+.step:not(.collect) { position: relative; }
+.step ul { margin-top: calc(var(--u) * 1.3); }
+.step:not(.collect)::before { content: ""; position: absolute; right: calc(100% + var(--u) * .4); top: 60%; width: calc(var(--u) * 1.9); border-top: 3px dotted #7d9a6c; }
+.platform { padding: calc(var(--u) * .8); border-radius: calc(var(--u) * 1.2); background: #fff; }
+.network .flow .platform li { padding: calc(var(--u) * .85) calc(var(--u) * .7); gap: .6em; font-size: max(12px, calc(var(--u) * 1.3)); font-weight: 600; }
+.platform li:not(.api)::before { content: ""; width: .45em; height: .8em; margin: -.2em .2em 0; border: solid var(--green); border-width: 0 .17em .17em 0; transform: rotate(45deg); }
+.network .flow .platform .api { justify-content: center; margin-top: calc(var(--u) * .5); border-radius: calc(var(--u) * .7); background: var(--green); color: #fff; white-space: nowrap; }
+.network .flow .buyers li { gap: calc(var(--u) * .9); padding: calc(var(--u) * .5) 0; font-size: max(12px, calc(var(--u) * 1.3)); font-weight: 650; line-height: 1.25; }
+.network .flow .buyers li > svg { width: calc(var(--u) * 4.4); height: calc(var(--u) * 4.4); padding: calc(var(--u) * .95); background: var(--green); stroke: #fff; }
+
 /* ---------- Navigation ---------- */
 .side, .pager { position: fixed; z-index: 2; background: rgb(236 243 235 / .92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 2px 14px rgb(18 38 29 / .07); }
 .side { top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%; display: grid; place-items: center; transition: background .2s; }
@@ -269,7 +290,8 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 
   .discovery h2 { font-size: 8.4vw; }
   .topic:is(.discovery, .inputs) .lead { font-size: 16px; }
-  .flow .half, .flow .half.dark { padding: 26px 24px; }
+  .flow .half { padding: 26px 24px; }
+  .flow .half.dark { padding: 26px 24px 92px; }
   .half .side-title { margin-bottom: 10px; font-size: 22px; }
   .flow .half li { gap: 14px; padding: 8px 0; }
   .flow .half li::after { display: none; }
@@ -327,6 +349,24 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
   .dashboard { padding: 12px; border-width: 6px; border-radius: 14px; font-size: 12px; }
   .fields { height: 150px; }
   .fields i { width: 18px; height: 18px; border-width: 3px; }
+  .network h2 { font-size: 32px; white-space: normal; }
+  .network .flow .half { padding: 26px 24px; }
+  .network .flow .half.dark { padding: 26px 24px 92px; }
+  .network .half.dark li > svg { width: 60px; height: 60px; padding: 12px; }
+  .network .half.dark .depends { margin-top: 16px; padding-top: 14px; font-size: 14px; }
+  .chain { display: flex; flex-direction: column; align-items: stretch; gap: 26px; }
+  .kerala { order: 1; height: 400px; margin-top: -14px; }
+  .step { order: 2; }
+  .step.collect { order: 0; width: auto; margin: 0; align-self: auto; }
+  .step:not(.collect)::before { display: none; }
+  .flow .half .step h3 { font-size: 19px; }
+  .step > p { font-size: 15px; }
+  .step ul { margin-top: 12px; }
+  .platform { padding: 8px; border-radius: 12px; }
+  .network .flow .platform li { padding: 10px; font-size: 15px; }
+  .network .flow .platform .api { margin-top: 6px; border-radius: 8px; }
+  .network .flow .buyers li { gap: 12px; padding: 5px 0; font-size: 15px; }
+  .network .flow .buyers li > svg { width: 48px; height: 48px; padding: 10px; }
   .strips { display: block; }
   .route, .route:first-child { padding: 0 24px 28px; }
   .route img, .route:first-child img { width: calc(100% + 48px); height: 190px; margin: 0 -24px 18px; }
@@ -335,7 +375,6 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
   .route p { font-size: 15px; }
   .route ul { gap: 8px; margin-top: 14px; }
   .route li { font-size: 13px; }
-  .plan { grid-template-columns: 1fr; gap: 16px; padding: 26px 24px 92px; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::after { animation: none !important; transition: none !important; }
