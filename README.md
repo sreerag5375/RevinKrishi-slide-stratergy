@@ -1,0 +1,1 @@
+# RevinKrishi-slide-stratergy
