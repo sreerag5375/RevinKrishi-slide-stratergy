@@ -172,6 +172,55 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 .community .flow .posts .expert :is(h3, small) { color: var(--forest); }
 .land > .rules { max-width: none; margin-top: calc(var(--u) * 1.6); font-size: max(13px, calc(var(--u) * 1.4)); color: #fff; }
 
+/* ---------- 6: IoT Devices. A reading travels from the field to the app and dashboard. ---------- */
+.devices h2 { font-size: calc(var(--u) * 3.45); white-space: nowrap; }
+.topic.devices header, .devices .halves { grid-template-columns: 64fr 36fr; }
+.devices .lead { padding-left: 0; font-size: max(14px, calc(var(--u) * 1.55)); }
+.devices .flow .half { padding: 0 3vw 0 var(--side); }
+.devices .flow .half.dark { padding: 0 var(--side) 0 3vw; }
+.devices .flow .half li::after { display: none; }
+.devices .half.dark li > svg { width: calc(var(--u) * 5.6); height: calc(var(--u) * 5.6); padding: calc(var(--u) * 1); }
+.devices .scene { background: linear-gradient(rgb(255 255 255 / .55), transparent 45%), url("../assets/photos/walk.jpg") 0 85% / 160% auto; }
+.signal { display: grid; grid-template-columns: 24fr 27fr 42fr; gap: calc(var(--u) * 3.4); align-items: end; }
+.signal figure { position: relative; margin: 0; }
+.signal figcaption { margin-top: calc(var(--u) * 1); padding: calc(var(--u) * .6) calc(var(--u) * .5); border-radius: calc(var(--u) * .8); background: #fff; text-align: center; font-size: max(11px, calc(var(--u) * 1.15)); line-height: 1.3; color: var(--soft); }
+.signal figcaption b { display: block; font-size: 1.2em; color: var(--ink); }
+.signal .device > svg { display: block; height: calc(var(--u) * 25); margin: 0 auto calc(var(--u) * -1); }
+/* dotted signal between the three */
+.signal figure + figure::before { content: ""; position: absolute; right: calc(100% + var(--u) * .3); top: 38%; width: calc(var(--u) * 2.8); border-top: 3px dotted var(--forest); }
+.handset { height: calc(var(--u) * 22); padding: calc(var(--u) * 1.5) calc(var(--u) * 1) 0; border: calc(var(--u) * .5) solid #0a1811; border-radius: calc(var(--u) * 2); background: #fff; font-size: max(10px, calc(var(--u) * 1.05)); line-height: 1.35; }
+.handset > b { font-size: 1.35em; }
+.handset p { margin-top: calc(var(--u) * 1); color: var(--soft); }
+.handset .alert { margin-top: .6em; padding: .6em .7em; border-radius: .6em; background: var(--leaf); color: var(--forest); }
+.alert b { display: block; }
+.handset i { display: block; height: .5em; margin-top: .35em; border-radius: 1em; background: linear-gradient(var(--green) 0 0) 0 / var(--v) 100% no-repeat #dfe8d7; }
+.dashboard { padding: calc(var(--u) * 1); border: calc(var(--u) * .5) solid #0a1811; border-radius: calc(var(--u) * 1.2); background: #fff; font-size: max(10px, calc(var(--u) * 1.05)); }
+.dashboard p { display: flex; align-items: center; justify-content: space-between; margin-bottom: .7em; }
+.dashboard p b { font-size: 1.35em; }
+.dashboard span { padding: .25em .7em; border-radius: 1em; background: var(--leaf); color: var(--forest); font-weight: 600; }
+.fields { position: relative; height: calc(var(--u) * 14); border-radius: .5em; background: url("../assets/photos/paddies.jpg") 50% / cover; }
+.fields i { position: absolute; left: 18%; top: 28%; width: calc(var(--u) * 1.5); height: calc(var(--u) * 1.5); border: calc(var(--u) * .3) solid #fff; border-radius: 50%; background: var(--green); }
+.fields i:nth-child(2) { left: 44%; top: 14%; }
+.fields i:nth-child(3) { left: 62%; top: 46%; }
+.fields i:nth-child(4) { left: 28%; top: 68%; }
+.fields i:nth-child(5) { left: 82%; top: 74%; }
+.fields .dry { background: var(--leaf); outline: calc(var(--u) * .5) solid rgb(166 206 69 / .5); }
+
+/* ---------- 7: Device Business. Three photo strips, one per route. ---------- */
+.routes h2 { font-size: calc(var(--u) * 4.8); white-space: nowrap; }
+.strips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; min-height: 0; }
+.route { display: flex; flex-direction: column; min-height: 0; padding: 0 2.4vw; background: var(--forest); color: #fff; }
+.route:first-child { padding-left: var(--side); }
+.route img { flex: none; align-self: flex-start; width: calc(100% + 4.8vw); height: 47%; margin: 0 -2.4vw calc(var(--u) * 1.7); }
+.route:first-child img { width: calc(100% + 2.4vw + var(--side)); margin-left: calc(var(--side) * -1); }
+.route [src*=farmer] { object-position: 50% 62%; }
+.route [src*=australia] { object-position: 50% 68%; }
+.route h3 { font-size: calc(var(--u) * 2.1); letter-spacing: -.01em; }
+.route p { margin-top: .5em; font-size: max(13px, calc(var(--u) * 1.4)); line-height: 1.42; color: #e4ecdf; text-wrap: pretty; }
+.route .who { margin-top: .25em; font-weight: 650; color: var(--leaf); }
+.route ul { display: flex; flex-wrap: wrap; gap: calc(var(--u) * .5); margin-top: calc(var(--u) * 1.2); }
+.route li { padding: .4em .8em; border-radius: 2em; background: var(--leaf); color: var(--forest); font-size: max(11px, calc(var(--u) * 1.1)); font-weight: 650; white-space: nowrap; }
+
 /* ---------- Navigation ---------- */
 .side, .pager { position: fixed; z-index: 2; background: rgb(236 243 235 / .92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 2px 14px rgb(18 38 29 / .07); }
 .side { top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%; display: grid; place-items: center; transition: background .2s; }
@@ -260,6 +309,32 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
   .community .flow .posts h3 { font-size: 14px; }
   .posts small { font-size: 12px; }
   .land > .rules { margin-top: 14px; font-size: 15px; }
+  .devices h2 { font-size: 32px; white-space: normal; }
+  .routes h2 { font-size: 8.4vw; }
+  .topic.devices .lead { font-size: 16px; }
+  .devices .flow .half { padding: 26px 24px; }
+  .devices .flow .half.dark { padding: 26px 24px 92px; }
+  .devices .half.dark li > svg { width: 60px; height: 60px; padding: 12px; }
+  .devices .scene { background-size: cover; background-position: 0 50%; }
+  .signal { grid-template-columns: 1fr 1fr; gap: 24px 20px; }
+  .signal .web { grid-column: 1 / -1; }
+  .signal .web::before { display: none; }
+  .signal figure + figure::before { right: 100%; width: 20px; }
+  .signal figcaption { margin-top: 10px; padding: 8px; border-radius: 10px; font-size: 13px; }
+  .signal .device > svg { height: 250px; margin-bottom: -10px; }
+  .handset { height: 236px; padding: 14px 12px 0; border-width: 6px; border-radius: 22px; font-size: 12px; }
+  .handset p { margin-top: 10px; }
+  .dashboard { padding: 12px; border-width: 6px; border-radius: 14px; font-size: 12px; }
+  .fields { height: 150px; }
+  .fields i { width: 18px; height: 18px; border-width: 3px; }
+  .strips { display: block; }
+  .route, .route:first-child { padding: 0 24px 28px; }
+  .route img, .route:first-child img { width: calc(100% + 48px); height: 190px; margin: 0 -24px 18px; }
+  .route:last-child { padding-bottom: 92px; }
+  .route h3 { font-size: 22px; }
+  .route p { font-size: 15px; }
+  .route ul { gap: 8px; margin-top: 14px; }
+  .route li { font-size: 13px; }
   .plan { grid-template-columns: 1fr; gap: 16px; padding: 26px 24px 92px; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
