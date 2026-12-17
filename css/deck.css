@@ -273,13 +273,15 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
 .panel.government header::before { display: none; }
 .government h2 { font-size: calc(var(--u) * 3.45); }
 /* one band only, so its three points run down the page */
-.government .bands { grid-template-rows: 1fr; }
-.government .band .side-title { margin-bottom: calc(var(--u) * 2.4); font-size: calc(var(--u) * 2.6); }
-.government .band ul { grid-auto-flow: row; gap: 0; }
-.government .band li { display: grid; grid-template-columns: calc(var(--u) * 8.4) 1fr; column-gap: calc(var(--u) * 2.4); align-items: center; padding: calc(var(--u) * 1.8) 0; border-top: 1px solid #12261d24; }
-.government .band li > svg { grid-row: 1 / 3; margin: 0; }
-.government .band li h3 { align-self: end; font-size: max(16px, calc(var(--u) * 2)); }
-.government .band li p { align-self: start; font-size: max(14px, calc(var(--u) * 1.5)); }
+.single .bands { grid-template-rows: 1fr; }
+.single .band .side-title { margin-bottom: calc(var(--u) * 2.4); font-size: calc(var(--u) * 2.6); }
+.single .band ul { grid-auto-flow: row; gap: 0; }
+.single .band li { display: grid; grid-template-columns: calc(var(--u) * 8.4) 1fr; column-gap: calc(var(--u) * 2.4); align-items: center; padding: calc(var(--u) * 1.8) 0; border-top: 1px solid #12261d24; }
+.single .band li > svg { grid-row: 1 / 3; margin: 0; }
+.single .band li:has(span) > svg { grid-row: 1 / 4; }
+.single .band li span { margin-top: calc(var(--u) * .5); font-size: max(13px, calc(var(--u) * 1.35)); color: var(--green); }
+.single .band li h3 { align-self: end; font-size: max(16px, calc(var(--u) * 2)); }
+.single .band li p { align-self: start; font-size: max(14px, calc(var(--u) * 1.5)); }
 .government figure { display: grid; grid-template-columns: calc(var(--u) * 15) 1fr; gap: calc(var(--u) * 1.5); align-items: center; margin: 0 0 calc(var(--u) * 4.5); }
 .panel.government figure img { position: static; width: 100%; height: auto; border-radius: calc(var(--u) * .9); }
 .government figcaption { font-size: max(12px, calc(var(--u) * 1.25)); line-height: 1.4; color: #d5e0d8; }
@@ -516,10 +518,10 @@ h3 { font-size: max(14px, calc(var(--u) * 1.55)); font-weight: 700; font-stretch
   .government figure { grid-template-columns: 150px 1fr; gap: 14px; margin-bottom: 26px; }
   .panel.government figure img { border-radius: 10px; }
   .government h2 { font-size: 36px; }
-  .government .band { padding-bottom: 92px; }
-  .government .band .side-title { margin-bottom: 14px; font-size: 22px; }
-  .government .band ul { display: block; }
-  .government .band li { grid-template-columns: 60px 1fr; column-gap: 14px; margin: 0; padding: 14px 0; }
+  .single .band { padding-bottom: 92px; }
+  .single .band .side-title { margin-bottom: 14px; font-size: 22px; }
+  .single .band ul { display: block; }
+  .single .band li { grid-template-columns: 60px 1fr; column-gap: 14px; margin: 0; padding: 14px 0; }
   .government .buyers { margin-top: 12px; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
